@@ -28,7 +28,20 @@
     "snackBoard": "Lemon-Dijon chicken salad in crisp phyllo cups, fresh grapes and a petite chocolate cream cup."
   },
   "country-beach-party": null,
-  "decades-flashback": null,
+  "decades-flashback": {
+    "dessert": {
+      "description": "Fudgy chocolate brownies with a creamy cheesecake swirl, rich and perfectly indulgent.",
+      "title": "Cheesecake Swirl Brownies"
+    },
+    "entree": {
+      "description": "Our fan-favorite sliders feature soft rolls filled with sliced turkey & swiss, and ham & havarti, melted to perfection and finished with a buttery garlic topping.",
+      "title": "Turkey Swiss & Ham Havarti Sliders"
+    },
+    "salad": {
+      "description": "Finely chopped Romaine, topped with feta, caramelized pecans, raspberry vinaigrette.",
+      "title": "Chopped Signature Salad"
+    }
+  },
   "doobie-brothers-and-three-dog-night": {
     "dessert": {
       "description": "Tender cinnamon apples beneath a buttery oat crumble, served with vanilla whipped cream.",
@@ -44,7 +57,21 @@
     },
     "snackBoard": "Braised-beef crostini with whipped garlic-herb cheese, fresh fruit and a petite warm apple crumble."
   },
-  "huey-lewis-and-hall-and-oates": null,
+  "huey-lewis-and-hall-and-oates": {
+    "dessert": {
+      "description": "Silky cheesecake cream over buttery graham crumbs, topped with fresh lemon-kissed strawberries.",
+      "title": "Strawberry Cheesecake Cups"
+    },
+    "entree": {
+      "description": "Herb-roasted chicken with a mushroom-Marsala cream sauce, Parmesan herb roasted potatoes, roasted parmesan asparagus and a warm garlic butter roll.",
+      "title": "Chicken Marsala"
+    },
+    "salad": {
+      "description": "Tender greens, sweet cherry tomatoes, fresh mozzarella pearls and basil with a white balsamic vinaigrette and a drizzle of aged balsamic glaze.",
+      "title": "Caprese Garden Salad"
+    },
+    "snackBoard": "Petite Tuscan chicken skewers with roasted sweet peppers, provolone and basil, fresh grapes and a petite strawberry cheesecake cup."
+  },
   "jackson-john-and-linda": null,
   "lionel-and-the-commodores": {
     "dessert": {
