@@ -11,7 +11,17 @@
     },
     "snackBoard": "Turkey Slider with Cranberry Delight Salad & Pumpkin Pie"
   },
-  "best-of-2027": null,
+  "best-of-2027": {
+    "dessert": {
+      "description": "A slice of soft rich pumpkin pie with a generous topping of heavy whipped cream.",
+      "title": "Pumpkin Pie with Fresh Whipped Cream"
+    },
+    "entree": {
+      "description": "Tender roasted turkey served with creamy mashed potatoes smothered in savory turkey gravy, a side of sweet-tangy cranberry relish, and a dinner roll.",
+      "title": "Oven-Roasted Turkey Breast"
+    },
+    "snackBoard": "Turkey Slider with Cranberry Delight Salad & Pumpkin Pie"
+  },
   "burt-bacharach": {
     "dessert": {
       "description": "Rich dark chocolate custard finished with softly whipped vanilla cream.",
@@ -92,14 +102,14 @@
       "title": "Cinnamon Chocolate Cream Cups"
     },
     "entree": {
-      "description": "Tender chicken enchiladas in a smooth, mild ancho-tomato sauce with cilantro-lime rice and seasoned black beans.",
+      "description": "Tasty chicken enchiladas in a smooth, mild ancho-tomato sauce with cilantro-lime rice and seasoned black beans.",
       "title": "Mild Red-Chile Chicken Enchiladas"
     },
     "salad": {
       "description": "Crisp romaine, cherry tomatoes, fresh avocado, cotija and crispy tortilla strips with a creamy cilantro-lime ranch.",
       "title": "Fiesta Chopped Salad"
     },
-    "snackBoard": "Mini red-chile chicken enchiladas with avocado crema and sour cream, black bean-corn salad and a petite cinnamon chocolate cream cup."
+    "snackBoard": "Mini chicken enchiladas with avocado crema and sour cream, black bean-corn salad and a petite cinnamon chocolate cream cup."
   },
   "lionel-and-the-commodores": {
     "dessert": {
@@ -116,5 +126,19 @@
     },
     "snackBoard": "Mini Slice of Cheesecake, Savory Crunch Mix & Fresh Seasonal Fruit"
   },
-  "paul-mccartney-and-wings": null
+  "paul-mccartney-and-wings": {
+    "dessert": {
+      "description": "Moist, bright lemon cake finished with a sweet lemon frosting drizzle.",
+      "title": "Lemon Cake"
+    },
+    "entree": {
+      "description": "A true British pub classic and the beef cousin of shepherd's pie: savory beef, carrots and peas beneath a golden cheddar mashed potato topping, served with lemon-honey roasted carrots and a warm dinner roll.",
+      "title": "British-Style Beef Cottage Pie"
+    },
+    "salad": {
+      "description": "Tender greens with roasted butternut squash, sliced pear, candied walnuts and feta in a maple-balsamic vinaigrette.",
+      "title": "Autumn Harvest Salad"
+    },
+    "snackBoard": "White cheddar grilled cheese with honey-drizzled apple and a petite lemon cake square."
+  }
 }
