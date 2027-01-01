@@ -1,35 +1,5 @@
 [
   {
-    "id": 927602,
-    "show": "a-big-band-christmas",
-    "start": "2026-12-10T18:00",
-    "status": "sold-out"
-  },
-  {
-    "id": 927603,
-    "show": "a-big-band-christmas",
-    "start": "2026-12-11T18:00",
-    "status": "sold-out"
-  },
-  {
-    "id": 927604,
-    "show": "a-big-band-christmas",
-    "start": "2026-12-12T14:00",
-    "status": "sold-out"
-  },
-  {
-    "id": 927613,
-    "show": "a-big-band-christmas",
-    "start": "2026-12-12T18:00",
-    "status": "sold-out"
-  },
-  {
-    "id": 927607,
-    "show": "a-big-band-christmas",
-    "start": "2026-12-13T14:00",
-    "status": "sold-out"
-  },
-  {
     "id": 934487,
     "show": "best-of-2027",
     "start": "2027-11-05T18:00",

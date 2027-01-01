@@ -12,7 +12,16 @@
     "snackBoard": "Turkey Slider with Cranberry Delight Salad & Pumpkin Pie"
   },
   "best-of-2027": null,
-  "burt-bacharach": null,
+  "burt-bacharach": {
+    "entree": {
+      "description": "Herb-seasoned roasted chicken with a light lemon-dijon cream sauce, fluffy rice pilaf, served along side of lemon-honey roasted whole carrots and a warm dinner roll.",
+      "title": "Lemon-Dijon Chicken"
+    },
+    "salad": {
+      "description": "Crisp greens, thin honeycrisp apple slices, candied pecans, dried cranberries and shaved parmesan cheese with a light lemon-dijon vinaigrette.",
+      "title": "Winter Greens Salad"
+    }
+  },
   "country-beach-party": null,
   "decades-flashback": null,
   "doobie-brothers-and-three-dog-night": null,
