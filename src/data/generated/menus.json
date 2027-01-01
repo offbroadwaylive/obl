@@ -13,6 +13,10 @@
   },
   "best-of-2027": null,
   "burt-bacharach": {
+    "dessert": {
+      "description": "Rich dark chocolate custard finished with softly whipped vanilla cream.",
+      "title": "Dark Chocolate Cream Cups"
+    },
     "entree": {
       "description": "Herb-seasoned roasted chicken with a light lemon-dijon cream sauce, fluffy rice pilaf, served along side of lemon-honey roasted whole carrots and a warm dinner roll.",
       "title": "Lemon-Dijon Chicken"
@@ -20,7 +24,8 @@
     "salad": {
       "description": "Crisp greens, thin honeycrisp apple slices, candied pecans, dried cranberries and shaved parmesan cheese with a light lemon-dijon vinaigrette.",
       "title": "Winter Greens Salad"
-    }
+    },
+    "snackBoard": "Lemon-Dijon chicken salad in crisp phyllo cups, fresh grapes and a petite chocolate cream cup."
   },
   "country-beach-party": null,
   "decades-flashback": null,
