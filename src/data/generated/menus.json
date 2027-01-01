@@ -27,7 +27,21 @@
     },
     "snackBoard": "Lemon-Dijon chicken salad in crisp phyllo cups, fresh grapes and a petite chocolate cream cup."
   },
-  "country-beach-party": null,
+  "country-beach-party": {
+    "dessert": {
+      "description": "Summer peaches and blueberries beneath a golden, buttery cobbler crust, finished with vanilla whipped cream.",
+      "title": "Peach-Blueberry Cobbler"
+    },
+    "entree": {
+      "description": "Tender roasted chicken breast glazed with peach barbecue sauce, creamy cheddar macaroni, a chilled lime corn salad and Texas toast.",
+      "title": "Peach-BBQ Chicken"
+    },
+    "salad": {
+      "description": "Baby spinach and crisp romaine with fresh strawberries, candied pecans and feta, finished with a sweet poppy seed dressing.",
+      "title": "Strawberry Fields Spinach Salad"
+    },
+    "snackBoard": "Peach-BBQ pulled chicken on cornbread and a petite peach-blueberry cobbler."
+  },
   "decades-flashback": {
     "dessert": {
       "description": "Fudgy chocolate brownies with a creamy cheesecake swirl, rich and perfectly indulgent.",
@@ -72,7 +86,21 @@
     },
     "snackBoard": "Petite Tuscan chicken skewers with roasted sweet peppers, provolone and basil, fresh grapes and a petite strawberry cheesecake cup."
   },
-  "jackson-john-and-linda": null,
+  "jackson-john-and-linda": {
+    "dessert": {
+      "description": "Dark chocolate custard with warm cinnamon and a soft vanilla cream finish.",
+      "title": "Cinnamon Chocolate Cream Cups"
+    },
+    "entree": {
+      "description": "Tender chicken enchiladas in a smooth, mild ancho-tomato sauce with cilantro-lime rice and seasoned black beans.",
+      "title": "Mild Red-Chile Chicken Enchiladas"
+    },
+    "salad": {
+      "description": "Crisp romaine, cherry tomatoes, fresh avocado, cotija and crispy tortilla strips with a creamy cilantro-lime ranch.",
+      "title": "Fiesta Chopped Salad"
+    },
+    "snackBoard": "Mini red-chile chicken enchiladas with avocado crema and sour cream, black bean-corn salad and a petite cinnamon chocolate cream cup."
+  },
   "lionel-and-the-commodores": {
     "dessert": {
       "description": "Rich silky cheesecake finished with a vibrant raspberry drizzle.",
