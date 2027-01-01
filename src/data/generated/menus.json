@@ -29,7 +29,21 @@
   },
   "country-beach-party": null,
   "decades-flashback": null,
-  "doobie-brothers-and-three-dog-night": null,
+  "doobie-brothers-and-three-dog-night": {
+    "dessert": {
+      "description": "Tender cinnamon apples beneath a buttery oat crumble, served with vanilla whipped cream.",
+      "title": "Warm Apple Crumble"
+    },
+    "entree": {
+      "description": "Slow-braised beef with a rich tomato-rosemary jus, parmesan mashed potatoes, lemon green beans and a warm buttery garlic dinner roll.",
+      "title": "Tomato-Rosemary Braised Beef"
+    },
+    "salad": {
+      "description": "Crisp romaine hearts, shaved parmesan, crispy bacon and sweet cherry tomatoes in a creamy Caesar dressing topped with garlic-butter croutons",
+      "title": "Classic Caesar Salad"
+    },
+    "snackBoard": "Braised-beef crostini with whipped garlic-herb cheese, fresh fruit and a petite warm apple crumble."
+  },
   "huey-lewis-and-hall-and-oates": null,
   "jackson-john-and-linda": null,
   "lionel-and-the-commodores": {
